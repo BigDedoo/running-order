@@ -24,7 +24,8 @@ const CREW_DETAILS = {
   Lulu: { id: "user-lulu", color: "#e85d75" },
   Maxou: { id: "user-maxou", color: "#2f80ed" },
   Pant1: { id: "user-pant1", color: "#19a974" },
-  Toto: { id: "user-toto", color: "#b7791f" }
+  Toto: { id: "user-toto", color: "#b7791f" },
+  Nono: { id: "user-nono", color: "#8b5cf6" }
 };
 
 init();
