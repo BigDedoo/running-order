@@ -427,7 +427,7 @@ main {
   background: rgba(255, 250, 243, 0.65);
 }
 
-@media (max-width: 880px) {
+@media (max-width: 1023px) {
   .app-shell {
     grid-template-columns: 1fr;
   }
@@ -460,7 +460,7 @@ main {
 }
 
 /* Timetable Grid View for Desktop */
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .schedule {
     display: grid;
     grid-template-columns: 60px repeat(6, 1fr);
@@ -680,7 +680,7 @@ main {
 }
 
 /* Mobile filter rules: hide non-matching acts entirely in list view */
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
   /* Hide non-matching acts in mobile list view filters */
   body.filter-mine .act-card.not-filtered,
   body.filter-crew .act-card.not-filtered {
