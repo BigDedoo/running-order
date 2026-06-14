@@ -68,10 +68,17 @@ const initialState = {
   ]
 };
 
+const templatePath = path.join(dataDir, "state.json.template");
+
 async function ensureState() {
   await mkdir(dataDir, { recursive: true });
   if (!existsSync(statePath)) {
-    await writeFile(statePath, `${JSON.stringify(initialState, null, 2)}\n`);
+    if (existsSync(templatePath)) {
+      const templateData = await readFile(templatePath, "utf8");
+      await writeFile(statePath, templateData);
+    } else {
+      await writeFile(statePath, `${JSON.stringify(initialState, null, 2)}\n`);
+    }
   }
 }
 
