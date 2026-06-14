@@ -72,12 +72,50 @@ const templatePath = path.join(dataDir, "state.json.template");
 
 async function ensureState() {
   await mkdir(dataDir, { recursive: true });
+  const templateExists = existsSync(templatePath);
+
   if (!existsSync(statePath)) {
-    if (existsSync(templatePath)) {
+    if (templateExists) {
       const templateData = await readFile(templatePath, "utf8");
       await writeFile(statePath, templateData);
     } else {
       await writeFile(statePath, `${JSON.stringify(initialState, null, 2)}\n`);
+    }
+    return;
+  }
+
+  // If statePath already exists, merge the schedule and festival info from template if different
+  if (templateExists) {
+    try {
+      const dbData = await readFile(statePath, "utf8");
+      const templateData = await readFile(templatePath, "utf8");
+      
+      const dbState = JSON.parse(dbData);
+      const templateState = JSON.parse(templateData);
+      
+      const dbScheduleStr = JSON.stringify(dbState.schedule);
+      const templateScheduleStr = JSON.stringify(templateState.schedule);
+      const dbFestivalStr = JSON.stringify(dbState.festival);
+      const templateFestivalStr = JSON.stringify(templateState.festival);
+      
+      if (dbScheduleStr !== templateScheduleStr || dbFestivalStr !== templateFestivalStr) {
+        dbState.schedule = templateState.schedule;
+        dbState.festival = templateState.festival;
+        
+        // Clean up orphaned likes for acts that no longer exist in the new schedule
+        const validActIds = new Set(templateState.schedule.flatMap(day => day.acts.map(act => act.id)));
+        dbState.likes = dbState.likes || {};
+        for (const actId of Object.keys(dbState.likes)) {
+          if (!validActIds.has(actId)) {
+            delete dbState.likes[actId];
+          }
+        }
+        
+        await writeFile(statePath, `${JSON.stringify(dbState, null, 2)}\n`);
+        console.log("Database schedule and festival successfully updated from template.");
+      }
+    } catch (error) {
+      console.error("Error merging database from template on startup:", error);
     }
   }
 }
