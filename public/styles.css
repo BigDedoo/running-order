@@ -313,7 +313,7 @@ main {
 
 .schedule {
   display: grid;
-  gap: 14px;
+  position: relative;
 }
 
 .day-heading {
@@ -330,14 +330,30 @@ main {
 }
 
 .act-card {
-  display: grid;
-  grid-template-columns: 86px 1fr;
-  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: rgba(255, 250, 243, 0.92);
-  box-shadow: 0 10px 24px rgba(31, 25, 16, 0.08);
-  padding: 16px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.2s ease;
+}
+
+/* Dimmed style for non-matching acts when filter is active */
+.act-card.not-filtered {
+  opacity: 0.3 !important;
+  filter: grayscale(30%) !important;
+  border-style: dashed !important;
+  box-shadow: none !important;
+  transform: none !important;
+  z-index: 1 !important;
+}
+
+.act-card.not-filtered:hover {
+  opacity: 0.8 !important;
+  filter: none !important;
+  z-index: 3 !important;
 }
 
 .act-time {
@@ -369,6 +385,7 @@ main {
   font-size: 0.78rem;
   font-weight: 850;
   text-transform: uppercase;
+  display: none !important;
 }
 
 .act-heading h3 {
@@ -556,9 +573,6 @@ main {
     place-items: start !important;
   }
 
-  .act-card .stage {
-    display: none !important; /* stage name is in the column header */
-  }
 
   .act-card h3 {
     font-size: 0.8rem !important;
@@ -662,131 +676,144 @@ main {
     transform: scale(1.15);
   }
 
-  /* Dimmed style for non-matching acts when filter is active */
-  .act-card.not-filtered {
-    opacity: 0.3 !important;
-    filter: grayscale(30%) !important;
-    border-style: dashed !important;
-    box-shadow: none !important;
-    transform: none !important;
-    z-index: 1 !important;
-  }
-  
-  .act-card.not-filtered:hover {
-    opacity: 0.8 !important; /* highlight slightly on hover so they can still see it */
-    filter: none !important;
-    z-index: 3 !important;
-  }
 }
 
 /* Mobile filter rules: hide non-matching acts entirely in list view */
 @media (max-width: 1023px) {
-  /* Hide non-matching acts in mobile list view filters */
-  body.filter-mine .act-card.not-filtered,
-  body.filter-crew .act-card.not-filtered {
+  .schedule {
+    display: grid;
+    grid-template-columns: 50px repeat(6, calc((100vw - 102px) / 3));
+    grid-auto-rows: 12px;
+    column-gap: 8px;
+    row-gap: 0;
+    position: relative;
+    padding-top: 10px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .day-heading {
     display: none !important;
   }
 
-  /* Compact Act Card for Mobile Devices */
-  .act-card {
+  .stage-header {
+    position: sticky;
+    top: 0;
+    z-index: 12;
     display: flex;
-    flex-direction: column;
-    padding: 12px;
-    gap: 8px;
-    background: rgba(255, 250, 243, 0.95);
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    margin-bottom: 4px;
-    box-shadow: 0 4px 12px rgba(31, 25, 16, 0.04);
+    align-items: center;
+    justify-content: center;
+    background: #182337;
+    color: white;
+    font-size: 0.64rem;
+    font-weight: 850;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: center;
+    padding: 6px 4px;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    height: 32px;
+    margin-bottom: 10px;
+  }
+
+  .grid-hour-line {
+    grid-column: 1 / 8;
+    border-top: 1px dashed var(--line);
+    height: 0;
+    margin-top: 0;
+    pointer-events: none;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hour-label {
+    position: sticky;
+    left: 0;
+    transform: translateY(-50%);
+    font-size: 0.68rem;
+    font-weight: 800;
+    color: var(--muted);
+    background: var(--paper);
+    padding: 2px 6px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+  }
+
+  .act-card {
+    padding: 4px 6px !important;
+    gap: 2px !important;
+    background: rgba(255, 250, 243, 0.96);
+    box-shadow: 0 4px 10px rgba(31, 25, 16, 0.04);
   }
 
   .act-time {
-    background: #e5f1ff;
-    color: #153e75;
-    font-size: 0.85rem;
-    font-weight: 800;
-    padding: 3px 8px;
-    border-radius: 4px;
-    display: inline-block;
-    align-self: flex-start;
-    min-height: auto;
-    width: auto;
-  }
-
-  .act-body {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    width: 100%;
-  }
-
-  .act-heading {
-    display: flex;
-    flex-direction: row !important;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-
-  .act-heading > div {
-    min-width: 0;
-  }
-
-  .act-heading h3 {
-    font-size: 1.1rem;
-    font-weight: 850;
-    margin: 2px 0 0 0;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .act-heading .stage {
-    font-size: 0.74rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    color: var(--muted);
-    letter-spacing: 0.5px;
-    margin: 0;
-  }
-
-  .like-button {
-    flex: 0 0 auto;
+    min-height: auto !important;
     width: auto !important;
-    height: 36px;
-    padding: 0 10px !important;
-    font-size: 0.8rem;
-    border-radius: 6px;
-    margin: 0;
+    background: transparent !important;
+    color: var(--gold) !important;
+    font-size: 0.6rem !important;
+    display: inline-block !important;
+    padding: 0 !important;
+    margin-bottom: 0px !important;
+    place-items: start !important;
+    align-self: flex-start !important;
+    padding-right: 22px !important;
   }
 
-  .like-button .like-label {
-    display: none; /* Only show heart on mobile */
+  .act-card .like-label {
+    display: none !important;
   }
 
-  .like-button .heart {
-    font-size: 1.1rem;
-    margin: 0;
+  .act-card h3 {
+    font-size: 0.72rem !important;
+    font-weight: 800 !important;
+    margin: 0 0 2px !important;
+    line-height: 1.1 !important;
+    word-break: break-word !important;
+    padding-right: 16px;
   }
 
-  .attendees {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    min-height: auto;
-    margin-top: 4px;
+  .act-card .like-button {
+    position: absolute !important;
+    top: 4px !important;
+    right: 4px !important;
+    min-height: 20px !important;
+    width: 20px !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+    border: 1px solid var(--line) !important;
+    background: white !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+    margin: 0 !important;
   }
 
-  .attendees::before {
-    content: "Picks:";
-    font-size: 0.75rem;
-    font-weight: 750;
-    color: var(--muted);
-    margin-right: 4px;
+  .act-card .like-button .heart {
+    font-size: 0.72rem !important;
+  }
+
+  .act-card .no-picks {
+    display: block !important;
+    font-size: 0.68rem !important;
+    color: var(--muted) !important;
+    margin-top: auto !important;
+  }
+
+  .act-card .attendees {
+    margin-top: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    min-height: auto !important;
+    padding-top: 4px;
   }
 
   .act-card .attendee-pill {
-    display: flex !important;
+    display: inline-flex !important;
     align-items: center !important;
     gap: 0 !important;
     background: transparent !important;
@@ -795,16 +822,17 @@ main {
     box-shadow: none !important;
   }
 
-  .attendee-name {
-    display: none !important; /* hide names to save space */
+  .act-card .attendee-name {
+    display: none !important;
   }
 
   .act-card .avatar {
-    width: 24px !important;
-    height: 24px !important;
-    font-size: 0.65rem !important;
-    border: 2px solid white;
-    margin-left: -6px; /* stack/overlap avatars nicely */
+    width: 18px !important;
+    height: 18px !important;
+    font-size: 0.52rem !important;
+    border: 1px solid white !important;
+    margin-left: -5px;
+    margin-right: 0 !important;
   }
 
   .act-card .attendee-pill:first-of-type .avatar {
