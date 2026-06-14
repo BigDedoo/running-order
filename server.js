@@ -20,6 +20,13 @@ const contentTypes = {
   ".ico": "image/x-icon"
 };
 
+const noCacheHeaders = {
+  "Cache-Control": "no-store, no-cache, must-revalidate, proxy-revalidate",
+  "Pragma": "no-cache",
+  "Expires": "0",
+  "Surrogate-Control": "no-store"
+};
+
 const initialState = {
   festival: {
     name: "Festival Running Order",
@@ -131,7 +138,10 @@ async function saveState(state) {
 }
 
 function sendJson(res, status, payload) {
-  res.writeHead(status, { "content-type": "application/json; charset=utf-8" });
+  res.writeHead(status, {
+    "content-type": "application/json; charset=utf-8",
+    ...noCacheHeaders
+  });
   res.end(JSON.stringify(payload));
 }
 
@@ -245,12 +255,16 @@ async function serveStatic(req, res) {
     const data = await readFile(filePath);
     const extension = path.extname(filePath);
     res.writeHead(200, {
-      "content-type": contentTypes[extension] || "application/octet-stream"
+      "content-type": contentTypes[extension] || "application/octet-stream",
+      ...noCacheHeaders
     });
     res.end(data);
   } catch {
     const data = await readFile(path.join(publicDir, "index.html"));
-    res.writeHead(200, { "content-type": contentTypes[".html"] });
+    res.writeHead(200, {
+      "content-type": contentTypes[".html"],
+      ...noCacheHeaders
+    });
     res.end(data);
   }
 }

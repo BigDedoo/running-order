@@ -77,7 +77,7 @@ function wireEvents() {
 }
 
 async function loadState() {
-  const response = await fetch("/api/state");
+  const response = await fetch("/api/state", { cache: "no-store" });
   state.data = await response.json();
   state.selectedDay ||= state.data.schedule[0]?.id;
   render();
