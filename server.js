@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const publicDir = path.join(__dirname, "public");
 const dataDir = path.join(__dirname, "data");
 const statePath = path.join(dataDir, "state.json");
-const port = Number(process.env.PORT || 3000);
+const port = Number(process.env.PORT || 3030);
 
 const contentTypes = {
   ".html": "text/html; charset=utf-8",
