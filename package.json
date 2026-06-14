@@ -1,0 +1,17 @@
+{
+  "name": "festival-running-order",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A shared festival running order app for friends.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}

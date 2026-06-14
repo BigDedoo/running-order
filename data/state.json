@@ -1,0 +1,1954 @@
+{
+  "festival": {
+    "name": "Hellfest 2026",
+    "location": "Clisson, France",
+    "updatedAt": "2026-06-14T14:47:38.674Z"
+  },
+  "users": {
+    "user-toto": {
+      "id": "user-toto",
+      "name": "Toto",
+      "color": "#b7791f"
+    },
+    "user-maxou": {
+      "id": "user-maxou",
+      "name": "Maxou",
+      "color": "#2f80ed"
+    }
+  },
+  "likes": {
+    "thursday-1600-we-came-as-romans": [
+      "user-toto"
+    ],
+    "thursday-1730-the-plot-in-you": [
+      "user-toto",
+      "user-maxou"
+    ],
+    "thursday-1905-breaking-benjamin": [
+      "user-toto"
+    ],
+    "thursday-2345-bring-me-the-horizon": [
+      "user-toto"
+    ],
+    "thursday-0120-alestorm": [
+      "user-toto"
+    ],
+    "thursday-2210-sk-a-ld": [
+      "user-toto"
+    ],
+    "friday-1420-tesseract": [
+      "user-toto"
+    ],
+    "friday-1835-helloween": [
+      "user-toto"
+    ],
+    "friday-2000-opeth": [
+      "user-toto"
+    ],
+    "friday-2315-sabaton": [
+      "user-toto"
+    ],
+    "friday-1250-crypta": [
+      "user-toto"
+    ],
+    "saturday-1930-anthrax": [
+      "user-toto"
+    ],
+    "saturday-2310-limp-bizkit": [
+      "user-toto"
+    ],
+    "saturday-0035-behemoth": [
+      "user-toto"
+    ],
+    "saturday-1745-obscura": [
+      "user-toto"
+    ],
+    "saturday-1610-severe-torture": [
+      "user-toto"
+    ],
+    "sunday-1600-black-veil-brides": [
+      "user-toto"
+    ],
+    "sunday-1745-three-days-grace": [
+      "user-toto"
+    ],
+    "sunday-1945-architects": [
+      "user-toto"
+    ],
+    "sunday-2050-the-hives": [
+      "user-toto"
+    ],
+    "sunday-2155-bad-omens": [
+      "user-toto"
+    ],
+    "sunday-2315-mayhem": [
+      "user-toto"
+    ],
+    "thursday-1645-satanic-surfers": [
+      "user-maxou"
+    ],
+    "thursday-1905-the-inspector-cluzo": [
+      "user-maxou"
+    ]
+  },
+  "schedule": [
+    {
+      "id": "thursday",
+      "label": "Thursday",
+      "date": "2026-06-18",
+      "acts": [
+        {
+          "id": "thursday-0100-social-distortion",
+          "time": "01:00",
+          "stage": "Warzone",
+          "artist": "SOCIAL DISTORTION",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 01:00 > 02:00",
+          "startTime": "01:00",
+          "endTime": "02:00"
+        },
+        {
+          "id": "thursday-0100-feuerschwanz",
+          "time": "01:00",
+          "stage": "Temple",
+          "artist": "FEUERSCHWANZ",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 01:00 > 02:00",
+          "startTime": "01:00",
+          "endTime": "02:00"
+        },
+        {
+          "id": "thursday-0120-alestorm",
+          "time": "01:20",
+          "stage": "Mainstage 2",
+          "artist": "ALESTORM",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 01:20 > 02:10",
+          "startTime": "01:20",
+          "endTime": "02:10"
+        },
+        {
+          "id": "thursday-1600-we-came-as-romans",
+          "time": "16:00",
+          "stage": "Mainstage 1",
+          "artist": "WE CAME AS ROMANS",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 16:00 > 16:40",
+          "startTime": "16:00",
+          "endTime": "16:40"
+        },
+        {
+          "id": "thursday-1600-truckfighters",
+          "time": "16:00",
+          "stage": "Valley",
+          "artist": "TRUCKFIGHTERS",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 16:00 > 16:40",
+          "startTime": "16:00",
+          "endTime": "16:40"
+        },
+        {
+          "id": "thursday-1600-skaphos",
+          "time": "16:00",
+          "stage": "Altar",
+          "artist": "Skaphos",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 16:00 > 16:40",
+          "startTime": "16:00",
+          "endTime": "16:40"
+        },
+        {
+          "id": "thursday-1645-mikkey-dee-with-friends",
+          "time": "16:45",
+          "stage": "Mainstage 2",
+          "artist": "MIKKEY DEE WITH FRIENDS",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 16:45 > 17:25",
+          "startTime": "16:45",
+          "endTime": "17:25"
+        },
+        {
+          "id": "thursday-1645-satanic-surfers",
+          "time": "16:45",
+          "stage": "Warzone",
+          "artist": "SATANIC SURFERS",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 16:45 > 17:25",
+          "startTime": "16:45",
+          "endTime": "17:25"
+        },
+        {
+          "id": "thursday-1645-perchta",
+          "time": "16:45",
+          "stage": "Temple",
+          "artist": "PERCHTA",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 16:45 > 17:25",
+          "startTime": "16:45",
+          "endTime": "17:25"
+        },
+        {
+          "id": "thursday-1730-the-plot-in-you",
+          "time": "17:30",
+          "stage": "Mainstage 1",
+          "artist": "THE PLOT IN YOU",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 17:30 > 18:10",
+          "startTime": "17:30",
+          "endTime": "18:10"
+        },
+        {
+          "id": "thursday-1730-elder",
+          "time": "17:30",
+          "stage": "Valley",
+          "artist": "ELDER",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 17:30 > 18:10",
+          "startTime": "17:30",
+          "endTime": "18:10"
+        },
+        {
+          "id": "thursday-1730-devangelic",
+          "time": "17:30",
+          "stage": "Altar",
+          "artist": "DEVANGELIC",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 17:30 > 18:10",
+          "startTime": "17:30",
+          "endTime": "18:10"
+        },
+        {
+          "id": "thursday-1815-the-pretty-reckless",
+          "time": "18:15",
+          "stage": "Mainstage 2",
+          "artist": "THE PRETTY RECKLESS",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 18:15 > 19:00",
+          "startTime": "18:15",
+          "endTime": "19:00"
+        },
+        {
+          "id": "thursday-1815-shelter",
+          "time": "18:15",
+          "stage": "Warzone",
+          "artist": "SHELTER",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 18:15 > 19:00",
+          "startTime": "18:15",
+          "endTime": "19:00"
+        },
+        {
+          "id": "thursday-1815-winterfylleth",
+          "time": "18:15",
+          "stage": "Temple",
+          "artist": "WINTERFYLLETH",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 18:15 > 19:00",
+          "startTime": "18:15",
+          "endTime": "19:00"
+        },
+        {
+          "id": "thursday-1905-breaking-benjamin",
+          "time": "19:05",
+          "stage": "Mainstage 1",
+          "artist": "BREAKING BENJAMIN",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 19:05 > 19:55",
+          "startTime": "19:05",
+          "endTime": "19:55"
+        },
+        {
+          "id": "thursday-1905-the-inspector-cluzo",
+          "time": "19:05",
+          "stage": "Valley",
+          "artist": "THE INSPECTOR CLUZO",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 19:05 > 19:55",
+          "startTime": "19:05",
+          "endTime": "19:55"
+        },
+        {
+          "id": "thursday-1905-rivers-of-nihil",
+          "time": "19:05",
+          "stage": "Altar",
+          "artist": "RIVERS OF NIHIL",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 19:05 > 19:55",
+          "startTime": "19:05",
+          "endTime": "19:55"
+        },
+        {
+          "id": "thursday-2000-deep-purple",
+          "time": "20:00",
+          "stage": "Mainstage 2",
+          "artist": "DEEP PURPLE",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 20:00 > 21:10",
+          "startTime": "20:00",
+          "endTime": "21:10"
+        },
+        {
+          "id": "thursday-2000-lagwagon",
+          "time": "20:00",
+          "stage": "Warzone",
+          "artist": "LAGWAGON",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 20:00 > 21:00",
+          "startTime": "20:00",
+          "endTime": "21:00"
+        },
+        {
+          "id": "thursday-2000-borknagar",
+          "time": "20:00",
+          "stage": "Temple",
+          "artist": "BORKNAGAR",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 20:00 > 21:00",
+          "startTime": "20:00",
+          "endTime": "21:00"
+        },
+        {
+          "id": "thursday-2105-uncle-acid-and-the-deadbeats",
+          "time": "21:05",
+          "stage": "Valley",
+          "artist": "UNCLE ACID AND THE DEADBEATS",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 21:05 > 22:05",
+          "startTime": "21:05",
+          "endTime": "22:05"
+        },
+        {
+          "id": "thursday-2105-the-halo-effect",
+          "time": "21:05",
+          "stage": "Altar",
+          "artist": "THE HALO EFFECT",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 21:05 > 22:05",
+          "startTime": "21:05",
+          "endTime": "22:05"
+        },
+        {
+          "id": "thursday-2115-papa-roach",
+          "time": "21:15",
+          "stage": "Mainstage 1",
+          "artist": "PAPA ROACH",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 21:15 > 22:25",
+          "startTime": "21:15",
+          "endTime": "22:25"
+        },
+        {
+          "id": "thursday-2210-all-time-low",
+          "time": "22:10",
+          "stage": "Warzone",
+          "artist": "ALL TIME LOW",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 22:10 > 23:10",
+          "startTime": "22:10",
+          "endTime": "23:10"
+        },
+        {
+          "id": "thursday-2210-sk-a-ld",
+          "time": "22:10",
+          "stage": "Temple",
+          "artist": "SK A LD",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 22:10 > 23:10",
+          "startTime": "22:10",
+          "endTime": "23:10"
+        },
+        {
+          "id": "thursday-2230-alice-cooper",
+          "time": "22:30",
+          "stage": "Mainstage 2",
+          "artist": "ALICE COOPER",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 22:30 > 23:30",
+          "startTime": "22:30",
+          "endTime": "23:30"
+        },
+        {
+          "id": "thursday-2330-hommage-a-tribute-to-ozzy-osbourne",
+          "time": "23:30",
+          "stage": "Warzone",
+          "artist": "hommage à / tribute to ozzy osbourne",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 23h30 > 23h40 : hommage à / tribute to ozzy osbourne",
+          "startTime": "23:30",
+          "endTime": "23:40"
+        },
+        {
+          "id": "thursday-2345-bring-me-the-horizon",
+          "time": "23:45",
+          "stage": "Mainstage 1",
+          "artist": "BRING ME THE HORIZON",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 23:45 > 01:15",
+          "startTime": "23:45",
+          "endTime": "01:15"
+        },
+        {
+          "id": "thursday-2345-kadavar",
+          "time": "23:45",
+          "stage": "Valley",
+          "artist": "KADAVAR",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 23:45 > 00:55",
+          "startTime": "23:45",
+          "endTime": "00:55"
+        },
+        {
+          "id": "thursday-2345-igorrr",
+          "time": "23:45",
+          "stage": "Altar",
+          "artist": "IGORRR",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 23:45 > 00:55",
+          "startTime": "23:45",
+          "endTime": "00:55"
+        }
+      ]
+    },
+    {
+      "id": "friday",
+      "label": "Friday",
+      "date": "2026-06-19",
+      "acts": [
+        {
+          "id": "friday-0050-ultra-vomit",
+          "time": "00:50",
+          "stage": "Mainstage 1",
+          "artist": "ULTRA VOMIT",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 00:50 > 02:00",
+          "startTime": "00:50",
+          "endTime": "02:00"
+        },
+        {
+          "id": "friday-0055-the-dillinger-escape-plan",
+          "time": "00:55",
+          "stage": "Warzone",
+          "artist": "THE DILLINGER ESCAPE PLAN",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 00:55 > 02:00",
+          "startTime": "00:55",
+          "endTime": "02:00"
+        },
+        {
+          "id": "friday-0055-the-gathering",
+          "time": "00:55",
+          "stage": "Temple",
+          "artist": "THE GATHERING",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 00:55 > 02:00",
+          "startTime": "00:55",
+          "endTime": "02:00"
+        },
+        {
+          "id": "friday-1030-uravena",
+          "time": "10:30",
+          "stage": "Mainstage 2",
+          "artist": "URAVENA",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "friday-1030-dragunov",
+          "time": "10:30",
+          "stage": "Valley",
+          "artist": "DRAGUNOV",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "friday-1030-impureza",
+          "time": "10:30",
+          "stage": "Altar",
+          "artist": "IMPUREZA",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "friday-1105-blackrain",
+          "time": "11:05",
+          "stage": "Mainstage 1",
+          "artist": "BLACKRAIN",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "friday-1105-wake-the-dead",
+          "time": "11:05",
+          "stage": "Warzone",
+          "artist": "WAKE THE DEAD",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "friday-1105-mourir",
+          "time": "11:05",
+          "stage": "Temple",
+          "artist": "MOURIR",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "friday-1140-return-to-dust",
+          "time": "11:40",
+          "stage": "Mainstage 2",
+          "artist": "RETURN TO DUST",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 11:40 > 12:10",
+          "startTime": "11:40",
+          "endTime": "12:10"
+        },
+        {
+          "id": "friday-1140-yarostan",
+          "time": "11:40",
+          "stage": "Valley",
+          "artist": "YAROSTAN",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 11:40 > 12:10",
+          "startTime": "11:40",
+          "endTime": "12:10"
+        },
+        {
+          "id": "friday-1140-esodic",
+          "time": "11:40",
+          "stage": "Altar",
+          "artist": "ESODIC",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 11:40 > 12:10",
+          "startTime": "11:40",
+          "endTime": "12:10"
+        },
+        {
+          "id": "friday-1215-wings-of-steel",
+          "time": "12:15",
+          "stage": "Mainstage 1",
+          "artist": "WINGS OF STEEL",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 12:15 > 12:45",
+          "startTime": "12:15",
+          "endTime": "12:45"
+        },
+        {
+          "id": "friday-1215-gridiron",
+          "time": "12:15",
+          "stage": "Warzone",
+          "artist": "GRIDIRON",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 12:15 > 12:45",
+          "startTime": "12:15",
+          "endTime": "12:45"
+        },
+        {
+          "id": "friday-1215-killus",
+          "time": "12:15",
+          "stage": "Temple",
+          "artist": "KILLUS",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 12:15 > 12:45",
+          "startTime": "12:15",
+          "endTime": "12:45"
+        },
+        {
+          "id": "friday-1250-brothers-of-metal",
+          "time": "12:50",
+          "stage": "Mainstage 2",
+          "artist": "BROTHERS OF METAL",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 12:50 > 13:30",
+          "startTime": "12:50",
+          "endTime": "13:30"
+        },
+        {
+          "id": "friday-1250-rezn",
+          "time": "12:50",
+          "stage": "Valley",
+          "artist": "REZN",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 12:50 > 13:30",
+          "startTime": "12:50",
+          "endTime": "13:30"
+        },
+        {
+          "id": "friday-1250-crypta",
+          "time": "12:50",
+          "stage": "Altar",
+          "artist": "CRYPTA",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 12:50 > 13:30",
+          "startTime": "12:50",
+          "endTime": "13:30"
+        },
+        {
+          "id": "friday-1335-sortilege",
+          "time": "13:35",
+          "stage": "Mainstage 1",
+          "artist": "SORTILÈGE",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 13:35 > 14:15",
+          "startTime": "13:35",
+          "endTime": "14:15"
+        },
+        {
+          "id": "friday-1335-die-spitz",
+          "time": "13:35",
+          "stage": "Warzone",
+          "artist": "DIE SPITZ",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 13:35 > 14:15",
+          "startTime": "13:35",
+          "endTime": "14:15"
+        },
+        {
+          "id": "friday-1335-ponte-del-diavolo",
+          "time": "13:35",
+          "stage": "Temple",
+          "artist": "PONTE DEL DIAVOLO",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 13:35 > 14:15",
+          "startTime": "13:35",
+          "endTime": "14:15"
+        },
+        {
+          "id": "friday-1420-tesseract",
+          "time": "14:20",
+          "stage": "Mainstage 2",
+          "artist": "TESSERACT",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 14:20 > 15:00",
+          "startTime": "14:20",
+          "endTime": "15:00"
+        },
+        {
+          "id": "friday-1420-conjurer",
+          "time": "14:20",
+          "stage": "Valley",
+          "artist": "CONJURER",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 14:20 > 15:00",
+          "startTime": "14:20",
+          "endTime": "15:00"
+        },
+        {
+          "id": "friday-1420-blood-red-throne",
+          "time": "14:20",
+          "stage": "Altar",
+          "artist": "BLOOD RED THRONE",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 14:20 > 15:00",
+          "startTime": "14:20",
+          "endTime": "15:00"
+        },
+        {
+          "id": "friday-1505-queensryche",
+          "time": "15:05",
+          "stage": "Mainstage 1",
+          "artist": "QUEENSRŸCHE",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 15:05 > 15:50",
+          "startTime": "15:05",
+          "endTime": "15:50"
+        },
+        {
+          "id": "friday-1505-point-mort",
+          "time": "15:05",
+          "stage": "Warzone",
+          "artist": "POINT MORT",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 15:05 > 15:50",
+          "startTime": "15:05",
+          "endTime": "15:50"
+        },
+        {
+          "id": "friday-1505-einherjer",
+          "time": "15:05",
+          "stage": "Temple",
+          "artist": "EINHERJER",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 15:05 > 15:50",
+          "startTime": "15:05",
+          "endTime": "15:50"
+        },
+        {
+          "id": "friday-1555-bloodywood",
+          "time": "15:55",
+          "stage": "Mainstage 2",
+          "artist": "BLOODYWOOD",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 15:55 > 16:40",
+          "startTime": "15:55",
+          "endTime": "16:40"
+        },
+        {
+          "id": "friday-1555-stoned-jesus",
+          "time": "15:55",
+          "stage": "Valley",
+          "artist": "STONED JESUs",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 15:55 > 16:40",
+          "startTime": "15:55",
+          "endTime": "16:40"
+        },
+        {
+          "id": "friday-1555-sinsaenum",
+          "time": "15:55",
+          "stage": "Altar",
+          "artist": "SINSAENUM",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 15:55 > 16:40",
+          "startTime": "15:55",
+          "endTime": "16:40"
+        },
+        {
+          "id": "friday-1645-accept",
+          "time": "16:45",
+          "stage": "Mainstage 1",
+          "artist": "ACCEPT",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 16:45 > 17:35",
+          "startTime": "16:45",
+          "endTime": "17:35"
+        },
+        {
+          "id": "friday-1645-dying-wish",
+          "time": "16:45",
+          "stage": "Warzone",
+          "artist": "DYING WISH",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 16:45 > 17:35",
+          "startTime": "16:45",
+          "endTime": "17:35"
+        },
+        {
+          "id": "friday-1645-ml",
+          "time": "16:45",
+          "stage": "Temple",
+          "artist": "MØL",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 16:45 > 17:35",
+          "startTime": "16:45",
+          "endTime": "17:35"
+        },
+        {
+          "id": "friday-1740-sepultura",
+          "time": "17:40",
+          "stage": "Mainstage 2",
+          "artist": "SEPULTURA",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 17:40 > 18:30",
+          "startTime": "17:40",
+          "endTime": "18:30"
+        },
+        {
+          "id": "friday-1740-torche",
+          "time": "17:40",
+          "stage": "Valley",
+          "artist": "TORCHE",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 17:40 > 18:30",
+          "startTime": "17:40",
+          "endTime": "18:30"
+        },
+        {
+          "id": "friday-1740-sylosis",
+          "time": "17:40",
+          "stage": "Altar",
+          "artist": "SYLOSIS",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 17:40 > 18:30",
+          "startTime": "17:40",
+          "endTime": "18:30"
+        },
+        {
+          "id": "friday-1835-helloween",
+          "time": "18:35",
+          "stage": "Mainstage 1",
+          "artist": "HELLOWEEN",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 18:35 > 19:55",
+          "startTime": "18:35",
+          "endTime": "19:55"
+        },
+        {
+          "id": "friday-1835-ceremony",
+          "time": "18:35",
+          "stage": "Warzone",
+          "artist": "CEREMONY",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 18:35 > 19:25",
+          "startTime": "18:35",
+          "endTime": "19:25"
+        },
+        {
+          "id": "friday-1835-carach-angren",
+          "time": "18:35",
+          "stage": "Temple",
+          "artist": "CARACH ANGREN",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 18:35 > 19:25",
+          "startTime": "18:35",
+          "endTime": "19:25"
+        },
+        {
+          "id": "friday-1930-loathe",
+          "time": "19:30",
+          "stage": "Valley",
+          "artist": "LOATHE",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 19:30 > 20:30",
+          "startTime": "19:30",
+          "endTime": "20:30"
+        },
+        {
+          "id": "friday-1930-decapitated",
+          "time": "19:30",
+          "stage": "Altar",
+          "artist": "DECAPITATED",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 19:30 > 20:30",
+          "startTime": "19:30",
+          "endTime": "20:30"
+        },
+        {
+          "id": "friday-2000-opeth",
+          "time": "20:00",
+          "stage": "Mainstage 2",
+          "artist": "OPETH",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 20:00 > 20:55",
+          "startTime": "20:00",
+          "endTime": "20:55"
+        },
+        {
+          "id": "friday-2035-malevolence",
+          "time": "20:35",
+          "stage": "Warzone",
+          "artist": "MALEVOLENCE",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 20:35 > 21:35",
+          "startTime": "20:35",
+          "endTime": "21:35"
+        },
+        {
+          "id": "friday-2035-rotting-christ",
+          "time": "20:35",
+          "stage": "Temple",
+          "artist": "ROTTING CHRIST",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 20:35 > 21:35",
+          "startTime": "20:35",
+          "endTime": "21:35"
+        },
+        {
+          "id": "friday-2100-iron-maiden",
+          "time": "21:00",
+          "stage": "Mainstage 1",
+          "artist": "IRON MAIDEN",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 21:00 > 23:10",
+          "startTime": "21:00",
+          "endTime": "23:10"
+        },
+        {
+          "id": "friday-2140-slift",
+          "time": "21:40",
+          "stage": "Valley",
+          "artist": "slift",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 21:40 > 22:40",
+          "startTime": "21:40",
+          "endTime": "22:40"
+        },
+        {
+          "id": "friday-2140-periphery",
+          "time": "21:40",
+          "stage": "Altar",
+          "artist": "PERIPHERY",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 21:40 > 22:40",
+          "startTime": "21:40",
+          "endTime": "22:40"
+        },
+        {
+          "id": "friday-2245-la-dispute",
+          "time": "22:45",
+          "stage": "Warzone",
+          "artist": "LA DISPUTE",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 22:45 > 23:45",
+          "startTime": "22:45",
+          "endTime": "23:45"
+        },
+        {
+          "id": "friday-2245-my-dying-bride",
+          "time": "22:45",
+          "stage": "Temple",
+          "artist": "MY DYING BRIDE",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 22:45 > 23:45",
+          "startTime": "22:45",
+          "endTime": "23:45"
+        },
+        {
+          "id": "friday-2315-sabaton",
+          "time": "23:15",
+          "stage": "Mainstage 2",
+          "artist": "SABATON",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 23:15 > 00:45",
+          "startTime": "23:15",
+          "endTime": "00:45"
+        },
+        {
+          "id": "friday-2350-mastodon",
+          "time": "23:50",
+          "stage": "Valley",
+          "artist": "MASTODON",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 23:50 > 00:50",
+          "startTime": "23:50",
+          "endTime": "00:50"
+        },
+        {
+          "id": "friday-2350-blood-incantation",
+          "time": "23:50",
+          "stage": "Altar",
+          "artist": "BLOOD INCANTATION",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 23:50 > 00:50",
+          "startTime": "23:50",
+          "endTime": "00:50"
+        }
+      ]
+    },
+    {
+      "id": "saturday",
+      "label": "Saturday",
+      "date": "2026-06-20",
+      "acts": [
+        {
+          "id": "saturday-0035-behemoth",
+          "time": "00:35",
+          "stage": "Mainstage 2",
+          "artist": "behemoth",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 00:35 > 01:50",
+          "startTime": "00:35",
+          "endTime": "01:50"
+        },
+        {
+          "id": "saturday-0055-hatebreed",
+          "time": "00:55",
+          "stage": "Warzone",
+          "artist": "HATEBREED",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 00:55 > 02:00",
+          "startTime": "00:55",
+          "endTime": "02:00"
+        },
+        {
+          "id": "saturday-1030-locomuerte",
+          "time": "10:30",
+          "stage": "Mainstage 2",
+          "artist": "LOCOMUERTE",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "saturday-1030-coldcapsule",
+          "time": "10:30",
+          "stage": "Valley",
+          "artist": "COLD.CAPSULE",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "saturday-1030-dvrk",
+          "time": "10:30",
+          "stage": "Altar",
+          "artist": "DVRK",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "saturday-1105-slay-squad",
+          "time": "11:05",
+          "stage": "Mainstage 1",
+          "artist": "SLAY SQUAD",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "saturday-1105-false-reality",
+          "time": "11:05",
+          "stage": "Warzone",
+          "artist": "FALSE REALITY",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "saturday-1105-vigljos",
+          "time": "11:05",
+          "stage": "Temple",
+          "artist": "VIGLJÓS",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "saturday-1140-insanity-alert",
+          "time": "11:40",
+          "stage": "Mainstage 2",
+          "artist": "INSANITY ALERT",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 11:40 > 12:20",
+          "startTime": "11:40",
+          "endTime": "12:20"
+        },
+        {
+          "id": "saturday-1140-bruit",
+          "time": "11:40",
+          "stage": "Valley",
+          "artist": "BRUIT",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 11:40 > 12:20",
+          "startTime": "11:40",
+          "endTime": "12:20"
+        },
+        {
+          "id": "saturday-1140-profanation",
+          "time": "11:40",
+          "stage": "Altar",
+          "artist": "PROFANATION",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 11:40 > 12:20",
+          "startTime": "11:40",
+          "endTime": "12:20"
+        },
+        {
+          "id": "saturday-1225-thornhill",
+          "time": "12:25",
+          "stage": "Mainstage 1",
+          "artist": "THORNHILL",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 12:25 > 13:05",
+          "startTime": "12:25",
+          "endTime": "13:05"
+        },
+        {
+          "id": "saturday-1225-combust",
+          "time": "12:25",
+          "stage": "Warzone",
+          "artist": "COMBUST",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 12:25 > 13:05",
+          "startTime": "12:25",
+          "endTime": "13:05"
+        },
+        {
+          "id": "saturday-1225-hulder",
+          "time": "12:25",
+          "stage": "Temple",
+          "artist": "HULDER",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 12:25 > 13:05",
+          "startTime": "12:25",
+          "endTime": "13:05"
+        },
+        {
+          "id": "saturday-1310-escuela-grind",
+          "time": "13:10",
+          "stage": "Mainstage 2",
+          "artist": "ESCUELA GRIND",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 13:10 > 13:50",
+          "startTime": "13:10",
+          "endTime": "13:50"
+        },
+        {
+          "id": "saturday-1310-fange",
+          "time": "13:10",
+          "stage": "Valley",
+          "artist": "FANGE",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 13:10 > 13:50",
+          "startTime": "13:10",
+          "endTime": "13:50"
+        },
+        {
+          "id": "saturday-1310-cabal",
+          "time": "13:10",
+          "stage": "Altar",
+          "artist": "CABAL",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 13:10 > 13:50",
+          "startTime": "13:10",
+          "endTime": "13:50"
+        },
+        {
+          "id": "saturday-1355-house-of-protection",
+          "time": "13:55",
+          "stage": "Mainstage 1",
+          "artist": "HOUSE OF PROTECTION",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 13:55 > 14:35",
+          "startTime": "13:55",
+          "endTime": "14:35"
+        },
+        {
+          "id": "saturday-1355-king-810",
+          "time": "13:55",
+          "stage": "Warzone",
+          "artist": "KING 810",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 13:55 > 14:35",
+          "startTime": "13:55",
+          "endTime": "14:35"
+        },
+        {
+          "id": "saturday-1355-non-est-deus",
+          "time": "13:55",
+          "stage": "Temple",
+          "artist": "NON EST DEUS",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 13:55 > 14:35",
+          "startTime": "13:55",
+          "endTime": "14:35"
+        },
+        {
+          "id": "saturday-1440-gatecreeper",
+          "time": "14:40",
+          "stage": "Mainstage 2",
+          "artist": "GATECREEPER",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 14:40 > 15:20",
+          "startTime": "14:40",
+          "endTime": "15:20"
+        },
+        {
+          "id": "saturday-1440-psychonaut",
+          "time": "14:40",
+          "stage": "Valley",
+          "artist": "PSYCHONAUT",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 14:40 > 15:20",
+          "startTime": "14:40",
+          "endTime": "15:20"
+        },
+        {
+          "id": "saturday-1440-defeated-sanity",
+          "time": "14:40",
+          "stage": "Altar",
+          "artist": "DEFEATED SANITY",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 14:40 > 15:20",
+          "startTime": "14:40",
+          "endTime": "15:20"
+        },
+        {
+          "id": "saturday-1525-sidilarsen",
+          "time": "15:25",
+          "stage": "Mainstage 1",
+          "artist": "sidilarsen",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 15:25 > 16:05",
+          "startTime": "15:25",
+          "endTime": "16:05"
+        },
+        {
+          "id": "saturday-1525-cancer-bats",
+          "time": "15:25",
+          "stage": "Warzone",
+          "artist": "CANCER BATS",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 15:25 > 16:05",
+          "startTime": "15:25",
+          "endTime": "16:05"
+        },
+        {
+          "id": "saturday-1525-1914",
+          "time": "15:25",
+          "stage": "Temple",
+          "artist": "1914",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 15:25 > 16:05",
+          "startTime": "15:25",
+          "endTime": "16:05"
+        },
+        {
+          "id": "saturday-1610-crisix",
+          "time": "16:10",
+          "stage": "Mainstage 2",
+          "artist": "CRISIX",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 16:10 > 16:50",
+          "startTime": "16:10",
+          "endTime": "16:50"
+        },
+        {
+          "id": "saturday-1610-pigs-pigs-pigs-pigs-pigs-pigs-pigs",
+          "time": "16:10",
+          "stage": "Valley",
+          "artist": "PIGS PIGS PIGS PIGS PIGS PIGS PIGS",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 16:10 > 16:50",
+          "startTime": "16:10",
+          "endTime": "16:50"
+        },
+        {
+          "id": "saturday-1610-severe-torture",
+          "time": "16:10",
+          "stage": "Altar",
+          "artist": "SEVERE TORTURE",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 16:10 > 16:50",
+          "startTime": "16:10",
+          "endTime": "16:50"
+        },
+        {
+          "id": "saturday-1655-enhancer",
+          "time": "16:55",
+          "stage": "Mainstage 1",
+          "artist": "enhancer",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 16:55 > 17:40",
+          "startTime": "16:55",
+          "endTime": "17:40"
+        },
+        {
+          "id": "saturday-1655-trash-talk",
+          "time": "16:55",
+          "stage": "Warzone",
+          "artist": "TRASH TALK",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 16:55 > 17:40",
+          "startTime": "16:55",
+          "endTime": "17:40"
+        },
+        {
+          "id": "saturday-1655-gaerea",
+          "time": "16:55",
+          "stage": "Temple",
+          "artist": "GAEREA",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 16:55 > 17:40",
+          "startTime": "16:55",
+          "endTime": "17:40"
+        },
+        {
+          "id": "saturday-1745-cavalera-chaos-ad",
+          "time": "17:45",
+          "stage": "Mainstage 2",
+          "artist": "CAVALERA «CHAOS A.D.»",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 17:45 > 18:30",
+          "startTime": "17:45",
+          "endTime": "18:30"
+        },
+        {
+          "id": "saturday-1745-god-is-an-astronaut",
+          "time": "17:45",
+          "stage": "Valley",
+          "artist": "GOD IS AN ASTRONAUT",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 17:45 > 18:30",
+          "startTime": "17:45",
+          "endTime": "18:30"
+        },
+        {
+          "id": "saturday-1745-obscura",
+          "time": "17:45",
+          "stage": "Altar",
+          "artist": "OBSCURA",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 17:45 > 18:30",
+          "startTime": "17:45",
+          "endTime": "18:30"
+        },
+        {
+          "id": "saturday-1835-tom-morello",
+          "time": "18:35",
+          "stage": "Mainstage 1",
+          "artist": "TOM MORELLO",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 18:35 > 19:25",
+          "startTime": "18:35",
+          "endTime": "19:25"
+        },
+        {
+          "id": "saturday-1835-cro-mags",
+          "time": "18:35",
+          "stage": "Warzone",
+          "artist": "CRO-MAGS",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 18:35 > 19:25",
+          "startTime": "18:35",
+          "endTime": "19:25"
+        },
+        {
+          "id": "saturday-1835-oranssi-pazuzu",
+          "time": "18:35",
+          "stage": "Temple",
+          "artist": "ORANSSI PAZUZU",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 18:35 > 19:25",
+          "startTime": "18:35",
+          "endTime": "19:25"
+        },
+        {
+          "id": "saturday-1930-anthrax",
+          "time": "19:30",
+          "stage": "Mainstage 2",
+          "artist": "ANTHRAX",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 19:30 > 20:30",
+          "startTime": "19:30",
+          "endTime": "20:30"
+        },
+        {
+          "id": "saturday-1930-the-young-gods",
+          "time": "19:30",
+          "stage": "Valley",
+          "artist": "THE YOUNG GODS",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 19:30 > 20:30",
+          "startTime": "19:30",
+          "endTime": "20:30"
+        },
+        {
+          "id": "saturday-1930-septicflesh",
+          "time": "19:30",
+          "stage": "Altar",
+          "artist": "SEPTICFLESH",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 19:30 > 20:30",
+          "startTime": "19:30",
+          "endTime": "20:30"
+        },
+        {
+          "id": "saturday-2035-a-perfect-circle",
+          "time": "20:35",
+          "stage": "Mainstage 1",
+          "artist": "A PERFECT CIRCLE",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 20:35 > 21:45",
+          "startTime": "20:35",
+          "endTime": "21:45"
+        },
+        {
+          "id": "saturday-2035-kublai-khan-tx",
+          "time": "20:35",
+          "stage": "Warzone",
+          "artist": "KUBLAI KHAN TX",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 20:35 > 21:35",
+          "startTime": "20:35",
+          "endTime": "21:35"
+        },
+        {
+          "id": "saturday-2035-aura-noir",
+          "time": "20:35",
+          "stage": "Temple",
+          "artist": "AURA NOIR",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 20:35 > 21:35",
+          "startTime": "20:35",
+          "endTime": "21:35"
+        },
+        {
+          "id": "saturday-2140-amenra",
+          "time": "21:40",
+          "stage": "Valley",
+          "artist": "AMENRA",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 21:40 > 22:40",
+          "startTime": "21:40",
+          "endTime": "22:40"
+        },
+        {
+          "id": "saturday-2140-carcass",
+          "time": "21:40",
+          "stage": "Altar",
+          "artist": "CARCASS",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 21:40 > 22:40",
+          "startTime": "21:40",
+          "endTime": "22:40"
+        },
+        {
+          "id": "saturday-2150-megadeth",
+          "time": "21:50",
+          "stage": "Mainstage 2",
+          "artist": "MEGADETH",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 21:50 > 23:05",
+          "startTime": "21:50",
+          "endTime": "23:05"
+        },
+        {
+          "id": "saturday-2245-lionheart",
+          "time": "22:45",
+          "stage": "Warzone",
+          "artist": "LIONHEART",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 22:45 > 23:45",
+          "startTime": "22:45",
+          "endTime": "23:45"
+        },
+        {
+          "id": "saturday-2245-old-mans-child",
+          "time": "22:45",
+          "stage": "Temple",
+          "artist": "OLD MAN’S CHILD",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 22:45 > 23:45",
+          "startTime": "22:45",
+          "endTime": "23:45"
+        },
+        {
+          "id": "saturday-2310-limp-bizkit",
+          "time": "23:10",
+          "stage": "Mainstage 1",
+          "artist": "LIMP BIZKIT",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 23:10 > 00:30",
+          "startTime": "23:10",
+          "endTime": "00:30"
+        },
+        {
+          "id": "saturday-2350-cult-of-luna",
+          "time": "23:50",
+          "stage": "Valley",
+          "artist": "CULT OF LUNA",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 23:50 > 00:50",
+          "startTime": "23:50",
+          "endTime": "00:50"
+        },
+        {
+          "id": "saturday-2350-deicide",
+          "time": "23:50",
+          "stage": "Altar",
+          "artist": "DEICIDE",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 23:50 > 00:50",
+          "startTime": "23:50",
+          "endTime": "00:50"
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "label": "Sunday",
+      "date": "2026-06-21",
+      "acts": [
+        {
+          "id": "sunday-1030-the-funeral-portrait",
+          "time": "10:30",
+          "stage": "Mainstage 2",
+          "artist": "THE FUNERAL PORTRAIT",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "sunday-1030-karen-dio",
+          "time": "10:30",
+          "stage": "Warzone",
+          "artist": "KAREN DIÓ",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "sunday-1030-tempt-fate",
+          "time": "10:30",
+          "stage": "Altar",
+          "artist": "TEMPT FATE",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 10:30 > 11:00",
+          "startTime": "10:30",
+          "endTime": "11:00"
+        },
+        {
+          "id": "sunday-1105-not-scientists",
+          "time": "11:05",
+          "stage": "Mainstage 1",
+          "artist": "NOT SCIENTISTS",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "sunday-1105-alta-rossa",
+          "time": "11:05",
+          "stage": "Valley",
+          "artist": "ALTA ROSSA",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "sunday-1105-silhouette",
+          "time": "11:05",
+          "stage": "Temple",
+          "artist": "SILHOUETTE",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 11:05 > 11:35",
+          "startTime": "11:05",
+          "endTime": "11:35"
+        },
+        {
+          "id": "sunday-1140-revnoir",
+          "time": "11:40",
+          "stage": "Mainstage 2",
+          "artist": "REVNOIR",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 11:40 > 12:10",
+          "startTime": "11:40",
+          "endTime": "12:10"
+        },
+        {
+          "id": "sunday-1140-maid-of-ace",
+          "time": "11:40",
+          "stage": "Warzone",
+          "artist": "MAID OF ACE",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 11:40 > 12:10",
+          "startTime": "11:40",
+          "endTime": "12:10"
+        },
+        {
+          "id": "sunday-1140-bloodstain",
+          "time": "11:40",
+          "stage": "Altar",
+          "artist": "BLOODSTAIN",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 11:40 > 12:10",
+          "startTime": "11:40",
+          "endTime": "12:10"
+        },
+        {
+          "id": "sunday-1215-the-dwarves",
+          "time": "12:15",
+          "stage": "Mainstage 1",
+          "artist": "THE DWARVES",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 12:15 > 12:45",
+          "startTime": "12:15",
+          "endTime": "12:45"
+        },
+        {
+          "id": "sunday-1215-gnome",
+          "time": "12:15",
+          "stage": "Valley",
+          "artist": "GNOME",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 12:15 > 12:45",
+          "startTime": "12:15",
+          "endTime": "12:45"
+        },
+        {
+          "id": "sunday-1215-midnight-odyssey",
+          "time": "12:15",
+          "stage": "Temple",
+          "artist": "MIDNIGHT ODYSSEY",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 12:15 > 12:45",
+          "startTime": "12:15",
+          "endTime": "12:45"
+        },
+        {
+          "id": "sunday-1250-resolve",
+          "time": "12:50",
+          "stage": "Mainstage 2",
+          "artist": "RESOLVE",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 12:50 > 13:30",
+          "startTime": "12:50",
+          "endTime": "13:30"
+        },
+        {
+          "id": "sunday-1250-end-it",
+          "time": "12:50",
+          "stage": "Warzone",
+          "artist": "END IT",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 12:50 > 13:30",
+          "startTime": "12:50",
+          "endTime": "13:30"
+        },
+        {
+          "id": "sunday-1250-sublime-cadaveric-decomposition",
+          "time": "12:50",
+          "stage": "Altar",
+          "artist": "SUBLIME CADAVERIC DECOMPOSITION",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 12:50 > 13:30",
+          "startTime": "12:50",
+          "endTime": "13:30"
+        },
+        {
+          "id": "sunday-1335-the-bones",
+          "time": "13:35",
+          "stage": "Mainstage 1",
+          "artist": "THE BONES",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 13:35 > 14:15",
+          "startTime": "13:35",
+          "endTime": "14:15"
+        },
+        {
+          "id": "sunday-1335-black-tusk",
+          "time": "13:35",
+          "stage": "Valley",
+          "artist": "BLACK TUSK",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 13:35 > 14:15",
+          "startTime": "13:35",
+          "endTime": "14:15"
+        },
+        {
+          "id": "sunday-1335-thy-light",
+          "time": "13:35",
+          "stage": "Temple",
+          "artist": "THY LIGHT",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 13:35 > 14:15",
+          "startTime": "13:35",
+          "endTime": "14:15"
+        },
+        {
+          "id": "sunday-1420-president",
+          "time": "14:20",
+          "stage": "Mainstage 2",
+          "artist": "PRESIDENT",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 14:20 > 15:05",
+          "startTime": "14:20",
+          "endTime": "15:05"
+        },
+        {
+          "id": "sunday-1420-drain",
+          "time": "14:20",
+          "stage": "Warzone",
+          "artist": "DRAIN",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 14:20 > 15:05",
+          "startTime": "14:20",
+          "endTime": "15:05"
+        },
+        {
+          "id": "sunday-1420-fulci",
+          "time": "14:20",
+          "stage": "Altar",
+          "artist": "FULCI",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 14:20 > 15:05",
+          "startTime": "14:20",
+          "endTime": "15:05"
+        },
+        {
+          "id": "sunday-1510-the-ataris",
+          "time": "15:10",
+          "stage": "Mainstage 1",
+          "artist": "THE ATARIS",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 15:10 > 15:55",
+          "startTime": "15:10",
+          "endTime": "15:55"
+        },
+        {
+          "id": "sunday-1510-soilent-green",
+          "time": "15:10",
+          "stage": "Valley",
+          "artist": "SOILENT GREEN",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 15:10 > 15:55",
+          "startTime": "15:10",
+          "endTime": "15:55"
+        },
+        {
+          "id": "sunday-1510-scour",
+          "time": "15:10",
+          "stage": "Temple",
+          "artist": "SCOUR",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 15:10 > 15:55",
+          "startTime": "15:10",
+          "endTime": "15:55"
+        },
+        {
+          "id": "sunday-1600-black-veil-brides",
+          "time": "16:00",
+          "stage": "Mainstage 2",
+          "artist": "BLACK VEIL BRIDES",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 16:00 > 16:45",
+          "startTime": "16:00",
+          "endTime": "16:45"
+        },
+        {
+          "id": "sunday-1600-buzzcocks",
+          "time": "16:00",
+          "stage": "Warzone",
+          "artist": "BUZZCOCKS",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 16:00 > 16:45",
+          "startTime": "16:00",
+          "endTime": "16:45"
+        },
+        {
+          "id": "sunday-1600-suicidal-angels",
+          "time": "16:00",
+          "stage": "Altar",
+          "artist": "SUICIDAL ANGELs",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 16:00 > 16:45",
+          "startTime": "16:00",
+          "endTime": "16:45"
+        },
+        {
+          "id": "sunday-1650-pennywise",
+          "time": "16:50",
+          "stage": "Mainstage 1",
+          "artist": "PENNYWISE",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 16:50 > 17:40",
+          "startTime": "16:50",
+          "endTime": "17:40"
+        },
+        {
+          "id": "sunday-1650-eyehategod",
+          "time": "16:50",
+          "stage": "Valley",
+          "artist": "EYEHATEGOD",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 16:50 > 17:40",
+          "startTime": "16:50",
+          "endTime": "17:40"
+        },
+        {
+          "id": "sunday-1650-gehenna",
+          "time": "16:50",
+          "stage": "Temple",
+          "artist": "GEHENNA",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 16:50 > 17:40",
+          "startTime": "16:50",
+          "endTime": "17:40"
+        },
+        {
+          "id": "sunday-1745-three-days-grace",
+          "time": "17:45",
+          "stage": "Mainstage 2",
+          "artist": "THREE DAYS GRACE",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 17:45 > 18:35",
+          "startTime": "17:45",
+          "endTime": "18:35"
+        },
+        {
+          "id": "sunday-1745-circle-jerks",
+          "time": "17:45",
+          "stage": "Warzone",
+          "artist": "CIRCLE JERKS",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 17:45 > 18:35",
+          "startTime": "17:45",
+          "endTime": "18:35"
+        },
+        {
+          "id": "sunday-1745-six-feet-under",
+          "time": "17:45",
+          "stage": "Altar",
+          "artist": "SIX FEET UNDER",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 17:45 > 18:35",
+          "startTime": "17:45",
+          "endTime": "18:35"
+        },
+        {
+          "id": "sunday-1840-rise-against",
+          "time": "18:40",
+          "stage": "Mainstage 1",
+          "artist": "RISE AGAINST",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 18:40 > 19:40",
+          "startTime": "18:40",
+          "endTime": "19:40"
+        },
+        {
+          "id": "sunday-1840-corrosion-of-conformity",
+          "time": "18:40",
+          "stage": "Valley",
+          "artist": "CORROSION OF CONFORMITY",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 18:40 > 19:40",
+          "startTime": "18:40",
+          "endTime": "19:40"
+        },
+        {
+          "id": "sunday-1840-wolves-in-the-throne-room",
+          "time": "18:40",
+          "stage": "Temple",
+          "artist": "WOLVES IN THE THRONE ROOM",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 18:40 > 19:40",
+          "startTime": "18:40",
+          "endTime": "19:40"
+        },
+        {
+          "id": "sunday-1945-architects",
+          "time": "19:45",
+          "stage": "Mainstage 2",
+          "artist": "ARCHITECTS",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 19:45 > 20:45",
+          "startTime": "19:45",
+          "endTime": "20:45"
+        },
+        {
+          "id": "sunday-1945-agnostic-front",
+          "time": "19:45",
+          "stage": "Warzone",
+          "artist": "AGNOSTIC FRONT",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 19:45 > 20:45",
+          "startTime": "19:45",
+          "endTime": "20:45"
+        },
+        {
+          "id": "sunday-1945-possessed",
+          "time": "19:45",
+          "stage": "Altar",
+          "artist": "POSSESSED",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 19:45 > 20:45",
+          "startTime": "19:45",
+          "endTime": "20:45"
+        },
+        {
+          "id": "sunday-2050-the-hives",
+          "time": "20:50",
+          "stage": "Mainstage 1",
+          "artist": "THE HIVES",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 20:50 > 21:50",
+          "startTime": "20:50",
+          "endTime": "21:50"
+        },
+        {
+          "id": "sunday-2050-acid-bath",
+          "time": "20:50",
+          "stage": "Valley",
+          "artist": "ACID BATH",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 20:50 > 21:50",
+          "startTime": "20:50",
+          "endTime": "21:50"
+        },
+        {
+          "id": "sunday-2050-marduk",
+          "time": "20:50",
+          "stage": "Temple",
+          "artist": "MARDUK",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 20:50 > 21:50",
+          "startTime": "20:50",
+          "endTime": "21:50"
+        },
+        {
+          "id": "sunday-2155-bad-omens",
+          "time": "21:55",
+          "stage": "Mainstage 2",
+          "artist": "BAD OMENS",
+          "genre": "Alternative Metal / Rock",
+          "notes": "Set time: 21:55 > 23:10",
+          "startTime": "21:55",
+          "endTime": "23:10"
+        },
+        {
+          "id": "sunday-2155-the-adicts",
+          "time": "21:55",
+          "stage": "Warzone",
+          "artist": "THE ADICTS",
+          "genre": "Punk / Hardcore",
+          "notes": "Set time: 21:55 > 23:10",
+          "startTime": "21:55",
+          "endTime": "23:10"
+        },
+        {
+          "id": "sunday-2155-napalm-death",
+          "time": "21:55",
+          "stage": "Altar",
+          "artist": "NAPALM DEATH",
+          "genre": "Death / Thrash Metal",
+          "notes": "Set time: 21:55 > 23:10",
+          "startTime": "21:55",
+          "endTime": "23:10"
+        },
+        {
+          "id": "sunday-2315-the-offspring",
+          "time": "23:15",
+          "stage": "Mainstage 1",
+          "artist": "THE OFFSPRING",
+          "genre": "Heavy Metal / Hard Rock",
+          "notes": "Set time: 23:15 > 00:30",
+          "startTime": "23:15",
+          "endTime": "00:30"
+        },
+        {
+          "id": "sunday-2315-down",
+          "time": "23:15",
+          "stage": "Valley",
+          "artist": "DOWN",
+          "genre": "Stoner / Doom / Psychedelic",
+          "notes": "Set time: 23:15 > 00:30",
+          "startTime": "23:15",
+          "endTime": "00:30"
+        },
+        {
+          "id": "sunday-2315-mayhem",
+          "time": "23:15",
+          "stage": "Temple",
+          "artist": "MAYHEM",
+          "genre": "Black / Pagan Metal",
+          "notes": "Set time: 23:15 > 00:30",
+          "startTime": "23:15",
+          "endTime": "00:30"
+        }
+      ]
+    }
+  ]
+}

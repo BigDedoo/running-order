@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Festival Running Order</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div>
+          <p class="eyebrow">Shared Festival Plan</p>
+          <h1 id="festivalName">Running Order</h1>
+          <p id="festivalLocation" class="muted">Loading schedule...</p>
+        </div>
+
+        <section class="profile-panel" aria-labelledby="profileTitle">
+          <div>
+            <h2 id="profileTitle">Profile</h2>
+            <p class="muted">You are coordinating as:</p>
+          </div>
+          <div class="profile-display">
+            <div id="userCard" class="user-card-display">
+              <!-- populated dynamically -->
+            </div>
+            <button id="switchUserButton" class="switch-user-button" type="button">Switch User</button>
+          </div>
+        </section>
+
+        <section class="crew-panel" aria-labelledby="crewTitle">
+          <div class="section-title">
+            <h2 id="crewTitle">Crew</h2>
+            <span id="crewCount" class="count-pill">0</span>
+          </div>
+          <div id="crewList" class="crew-list"></div>
+        </section>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <div class="day-tabs" id="dayTabs" role="tablist" aria-label="Festival days"></div>
+          <div class="view-controls" aria-label="Schedule filters">
+            <button class="filter-button active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="mine">Mine</button>
+            <button class="filter-button" data-filter="crew">Crew picks</button>
+          </div>
+        </header>
+
+        <section class="hero-strip" aria-label="Festival overview">
+          <div class="stage-visual">
+            <span class="beam beam-one"></span>
+            <span class="beam beam-two"></span>
+            <span class="beam beam-three"></span>
+            <div class="stage-shape">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div>
+            <p class="eyebrow">Live Coordination</p>
+            <h2>See the official order, then find your friends in the crowd.</h2>
+          </div>
+        </section>
+
+        <section id="schedule" class="schedule" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="actTemplate">
+      <article class="act-card">
+        <div class="act-time"></div>
+        <div class="act-body">
+          <div class="act-heading">
+            <div>
+              <p class="stage"></p>
+              <h3></h3>
+            </div>
+            <button class="like-button" type="button" aria-pressed="false">
+              <span class="heart" aria-hidden="true">♥</span>
+              <span class="like-label">Attend</span>
+            </button>
+          </div>
+          <div class="attendees"></div>
+        </div>
+      </article>
+    </template>
+    <div id="gateOverlay" class="gate-overlay">
+      <div class="gate-box">
+        <p class="eyebrow">Hellfest 2026 Crew</p>
+        <h2>Who are you?</h2>
+        <p class="muted">Select your profile to plan your schedule.</p>
+        <div class="gate-options">
+          <button class="gate-option-button" data-name="Lulu">
+            <span class="gate-avatar avatar-lulu">L</span>
+            <span class="gate-name">Lulu</span>
+          </button>
+          <button class="gate-option-button" data-name="Maxou">
+            <span class="gate-avatar avatar-maxou">M</span>
+            <span class="gate-name">Maxou</span>
+          </button>
+          <button class="gate-option-button" data-name="Pant1">
+            <span class="gate-avatar avatar-pant1">P</span>
+            <span class="gate-name">Pant1</span>
+          </button>
+          <button class="gate-option-button" data-name="Toto">
+            <span class="gate-avatar avatar-toto">T</span>
+            <span class="gate-name">Toto</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
