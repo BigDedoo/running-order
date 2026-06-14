@@ -454,25 +454,8 @@ main {
     padding-right: 14px;
   }
 
-  .profile-form,
-  .act-card {
+  .profile-form {
     grid-template-columns: 1fr;
-  }
-
-  .act-time {
-    min-height: 48px;
-    place-items: center start;
-    padding-left: 14px;
-  }
-
-  .act-heading {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .like-button {
-    justify-content: center;
-    width: 100%;
   }
 }
 
@@ -698,13 +681,239 @@ main {
 
 /* Mobile filter rules: hide non-matching acts entirely in list view */
 @media (max-width: 767px) {
+  /* Hide non-matching acts in mobile list view filters */
   body.filter-mine .act-card.not-filtered,
   body.filter-crew .act-card.not-filtered {
     display: none !important;
   }
-  
+
+  /* Compact Act Card for Mobile Devices */
+  .act-card {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 8px;
+    background: rgba(255, 250, 243, 0.95);
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    margin-bottom: 4px;
+    box-shadow: 0 4px 12px rgba(31, 25, 16, 0.04);
+  }
+
+  .act-time {
+    background: #e5f1ff;
+    color: #153e75;
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    align-self: flex-start;
+    min-height: auto;
+    width: auto;
+  }
+
+  .act-body {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .act-heading {
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .act-heading > div {
+    min-width: 0;
+  }
+
+  .act-heading h3 {
+    font-size: 1.1rem;
+    font-weight: 850;
+    margin: 2px 0 0 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .act-heading .stage {
+    font-size: 0.74rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    margin: 0;
+  }
+
+  .like-button {
+    flex: 0 0 auto;
+    width: auto !important;
+    height: 36px;
+    padding: 0 10px !important;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    margin: 0;
+  }
+
+  .like-button .like-label {
+    display: none; /* Only show heart on mobile */
+  }
+
+  .like-button .heart {
+    font-size: 1.1rem;
+    margin: 0;
+  }
+
+  .attendees {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: auto;
+    margin-top: 4px;
+  }
+
+  .attendees::before {
+    content: "Picks:";
+    font-size: 0.75rem;
+    font-weight: 750;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+
+  .act-card .attendee-pill {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+
   .attendee-name {
-    display: inline !important;
+    display: none !important; /* hide names to save space */
+  }
+
+  .act-card .avatar {
+    width: 24px !important;
+    height: 24px !important;
+    font-size: 0.65rem !important;
+    border: 2px solid white;
+    margin-left: -6px; /* stack/overlap avatars nicely */
+  }
+
+  .act-card .attendee-pill:first-of-type .avatar {
+    margin-left: 0;
+  }
+
+  /* Grid Area structural layout for phone screens */
+  .app-shell {
+    display: grid;
+    grid-template-areas:
+      "sidebar-header"
+      "profile"
+      "main"
+      "crew";
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .sidebar {
+    display: contents; /* let children participate in the app-shell grid */
+  }
+
+  .sidebar > div:first-child {
+    grid-area: sidebar-header;
+    background: #0c1018;
+    color: white;
+    padding: 16px;
+    margin: -14px -14px 0 -14px; /* full bleed */
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .sidebar > div:first-child .eyebrow {
+    color: var(--coral);
+    margin: 0;
+  }
+
+  .sidebar > div:first-child h1 {
+    font-size: 1.6rem;
+    margin: 4px 0;
+    font-weight: 850;
+  }
+
+  .sidebar > div:first-child #festivalLocation {
+    margin: 0;
+    font-size: 0.85rem;
+  }
+
+  .profile-panel {
+    grid-area: profile;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  }
+
+  .profile-panel h2 {
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+  }
+
+  .profile-panel .muted {
+    font-size: 0.8rem;
+    margin: 0;
+  }
+
+  .user-card-display {
+    margin: 8px 0 0 0 !important;
+    padding: 8px !important;
+  }
+
+  .switch-user-button {
+    width: auto !important;
+    margin-top: 8px !important;
+    padding: 6px 12px !important;
+    font-size: 0.8rem !important;
+  }
+
+  .crew-panel {
+    grid-area: crew;
+    background: #fffaf3;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    margin: 16px 0 0 0;
+  }
+
+  .crew-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .crew-member {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 4px 12px 4px 4px;
+    font-size: 0.85rem;
+    font-weight: 750;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+
+  main {
+    grid-area: main;
+    padding: 0 !important;
   }
 }
 
