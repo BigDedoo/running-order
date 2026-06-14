@@ -2,7 +2,7 @@
   "festival": {
     "name": "Hellfest 2026",
     "location": "Clisson, France",
-    "updatedAt": "2026-06-14T15:38:39.416Z"
+    "updatedAt": "2026-06-14T16:01:20.424Z"
   },
   "users": {
     "user-toto": {
@@ -14,6 +14,11 @@
       "id": "user-maxou",
       "name": "Maxou",
       "color": "#2f80ed"
+    },
+    "user-nono": {
+      "id": "user-nono",
+      "name": "Nono",
+      "color": "#b7791f"
     }
   },
   "likes": {
